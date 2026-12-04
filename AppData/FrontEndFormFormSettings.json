@@ -1,0 +1,17 @@
+{
+  "ApplicationVersion": "5.0.0.5",
+  "UserName": "amit",
+  "Date": "2026-12-04 12:12",
+  "FormSettings": {
+    "IsNRGChecked": true,
+    "IsMATChecked": true,
+    "IsDEMChecked": true,
+    "IsUserConstraintChecked": true,
+    "ThreadCount": -1,
+    "IsFillRCompareChecked": true,
+    "IsRunGdx2Veda": true,
+    "None": false,
+    "Times": true,
+    "Osemosys": false
+  }
+}

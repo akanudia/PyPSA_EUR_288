@@ -1,0 +1,18 @@
+id,src,lic,tf,note,ver,run
+P0001,pypsa-eur:clustered_network,ODbL-1.0,copy,"OSM-based grid, 50 clusters; node list and coordinates",v2026.11.1,harmonize
+P0002,pypsa-eur:powerplants,CC-BY-4.0,agg_bus_carrier,"powerplantmatching + GEM; summed by bus, fuel, technology, commissioning year",v2026.11.1,harmonize
+P0003,pypsa-eur:renewable_profiles,CC-BY-4.0,copy,"Atlite/ERA5+SARAH-3 2013; p_nom_max from land eligibility (CORINE, Natura 2000)",v2026.11.1,harmonize
+P0004,pypsa-eur:renewable_profiles,CC-BY-4.0,ts_aggregate,hourly p_max_pu averaged per VS timeslice (UTC hours),v2026.11.1,harmonize
+P0005,pypsa-eur:hydro,CC-BY-4.0,copy,"storage units PHS/hydro: p_nom, max_hours, efficiencies",v2026.11.1,harmonize
+P0006,pypsa-eur:hydro,CC-BY-4.0,ts_aggregate,hourly inflow summed per timeslice,v2026.11.1,harmonize
+P0007,pypsa-eur:clustered_network,ODbL-1.0,copy,AC lines and DC links after clustering,v2026.11.1,harmonize
+P0008,pypsa-eur:electricity_demand,unknown,ts_aggregate,ENTSO-E/OPSD 2013 hourly load; annual total and timeslice shares,v2026.11.1,harmonize
+P0009,pypsa-technology-data,CC-BY-4.0,copy,"costs_2050_processed.csv; investment EUR/MW, FOM %/a, VOM EUR/MWh",v2026.11.1,harmonize
+P0011,pypsa-eur:nuclear_p_max_pu,CC-BY-4.0,copy,"nuclear generator p_max_pu per node (country capacity factor, data/nuclear_p_max_pu.csv)",v2026.11.1,harmonize
+P0010,vervestacks:VS_mappings,CC-BY-4.0,copy,"timeslice design (base_ts_design column ts_288): month -> season, hour -> day block",,harmonize
+P0101,pypsa-eur:composed_network_<year>,CC-BY-4.0,copy,"sector links/stores/generators/loads of the overnight composed_<year> networks (2025, 2030, 2040, 2050; costs from technology-data of that year)",,
+P0102,pypsa-eur:composed_network_<year>,CC-BY-4.0,ts_aggregate,"hourly p_set summed, p_max_pu/p_min_pu/efficiency/e_min_pu/e_max_pu averaged per VS timeslice (ts_288)",,
+P0103,pypsa-eur:gas_network,CC-BY-4.0,copy,SciGRID_gas / IGGIELGN pipelines after clustering,,
+P0012,pypsa-eur:global_constraints,CC-BY-4.0,copy,CO2Limit-upper = 0 on co2 atmosphere in the 2050 network; written as 0.001 Mt so the row is not dropped,,
+P0013,assumption:EU ETS,,assumption,"EUA price ~70 EUR/t (2025 average) and ~100 EUR/t (2030), deflated to EUR2020 at 0.83; held flat after 2030",,
+P0014,assumption:power-sector 2040,,assumption,2040 cap 160 Mt = about 10% of 1990 power-sector CO2 of the 34 countries (EU 2040 target -90%),,
